@@ -1,5 +1,5 @@
 ! Title: [sukka] URL Redirector
-! Last modified: Wed, 16 Dec 2026 20:39:44 GMT
+! Last modified: Thu, 17 Dec 2026 17:29:48 GMT
 ! Description: uBlock Origin / AdGuard uritransform rules
 ! Homepage: https://github.com/SukkaW/Filters
 ! License: https://github.com/SukkaW/Filters/blob/master/LICENSE
